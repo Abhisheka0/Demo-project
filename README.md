@@ -1,2 +1,2 @@
 # Demo-project
-To get idea how to use GitHub
+To get idea how to use GitHub.
